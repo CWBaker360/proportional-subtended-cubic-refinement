@@ -5,7 +5,7 @@ type: software
 
 authors:
   - family-names: "Baker"
-    given-names: "Wayne"
+    given-names: "C. Wayne"
 
 version: "1.0.2"
 date-released: 2026-07-23
@@ -34,5 +34,5 @@ preferred-citation:
   title: "A Local Cubic Refinement Law for Proportional-Subtended Angle Division"
   authors:
     - family-names: "Baker"
-      given-names: "Wayne"
+      given-names: "C. Wayne"
   year: 2026

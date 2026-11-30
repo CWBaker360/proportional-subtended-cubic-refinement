@@ -1,5 +1,11 @@
 # Changelog
 
+## Repository maintenance — 2026-11-30 (no manuscript, result or licence changes)
+
+- `CITATION.cff` author set to the prospective convention "C. Wayne Baker". The manuscript byline is unchanged.
+- Added `.gitattributes` (`* -text`) so checkouts reproduce the committed bytes on every platform.
+- Preserved the previous partial `SHA256SUMS.txt` (16 entries) unchanged as `SHA256SUMS_historical_pre-2026-11-30.txt`. Generated a new, comprehensive active `SHA256SUMS.txt` over every tracked file except itself, hashing committed (index) bytes with `nseries-lean-verification/tools/make_sha256sums.py` (run unchanged). `lean/SHA256SUMS.txt` is unchanged.
+
 ## v1.0.2 — 2026-07-23
 
 - Standardized the repository under a dual-license structure.
